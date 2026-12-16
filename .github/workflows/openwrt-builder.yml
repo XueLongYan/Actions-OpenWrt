@@ -13,6 +13,7 @@
 name: OpenWrt Builder
 
 on:
+  workflow_dispatch:
   push:
   schedule:
     - cron: '0 03 * * *'
